@@ -19,6 +19,10 @@
 ###  * Implemented the Logistic Regression on the dataset 
 ###  * Normalized the data before feeding it to the model. 
 ###  * Displayed the Loss on TensorBoard and the changes in the accuracy.
+![](https://github.com/prudhvireddym/Python-Lab-3/blob/master/Screenshots/task-2(graph).png)
+![](https://github.com/prudhvireddym/Python-Lab-3/blob/master/Screenshots/task-2(graph1).png)
+![](https://github.com/prudhvireddym/Python-Lab-3/blob/master/Screenshots/task-2(output).png)
+![](https://github.com/prudhvireddym/Python-Lab-3/blob/master/Screenshots/task-2.png)
 
 ###  3.
 ###  * Implemented the image classification with CNN model on  datasets 
