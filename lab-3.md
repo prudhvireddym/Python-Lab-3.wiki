@@ -21,6 +21,10 @@
 ###  4.
 ###  * Implemented the text classification with CNN model on the following movie reviews dataset 
 
+![](https://github.com/prudhvireddym/Python-Lab-3/blob/master/Screenshots/4-1.PNG)
+![](https://github.com/prudhvireddym/Python-Lab-3/blob/master/Screenshots/4-2.PNG)
+![](https://github.com/prudhvireddym/Python-Lab-3/blob/master/Screenshots/4-3.PNG)
+
 ###  5.
 ###   * Implemented the text classification with LSTM model on the following movie reviews dataset.
 
