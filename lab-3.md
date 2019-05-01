@@ -8,6 +8,11 @@
 ###  * A Sequential model is build using keras to implement Linear Regression with data set.
 ###  * The graph on TensorBoardb. 
 ###  * Plotted the loss.
+![](https://github.com/prudhvireddym/Python-Lab-3/blob/master/Screenshots/task-1/task-1(1).png)
+![](https://github.com/prudhvireddym/Python-Lab-3/blob/master/Screenshots/task-1/task-1(2).png)
+![](https://github.com/prudhvireddym/Python-Lab-3/blob/master/Screenshots/task-1/task-1(graph).png)
+![](https://github.com/prudhvireddym/Python-Lab-3/blob/master/Screenshots/task-1/task-1(graph-2).png)
+![](https://github.com/prudhvireddym/Python-Lab-3/blob/master/Screenshots/task-1/task-1(output).png)
 
 
 ### 2.
