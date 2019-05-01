@@ -37,6 +37,7 @@
 ![](https://github.com/prudhvireddym/Python-Lab-3/blob/master/Screenshots/3o-1.PNG)
 ![](https://github.com/prudhvireddym/Python-Lab-3/blob/master/Screenshots/3o-2.PNG)
 ![](https://github.com/prudhvireddym/Python-Lab-3/blob/master/Screenshots/3o-3.PNG)
+![](https://github.com/prudhvireddym/Python-Lab-3/blob/master/Screenshots/3o-4.PNG)
 
 ###  4.
 ###  * Implemented the text classification with CNN model on the following movie reviews dataset 
