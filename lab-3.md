@@ -35,5 +35,6 @@
 
 ###  6.
 ###  * Compared the results of CNN and LSTM models, for the text classification.
-###  *  Checked which model is best for the text classification based on our results. 
+###  *  Checked which model is best for the text classification based on our results.
+ CNN has 98% of accuracy and LSTM has 95% accuracy on the dataset for the epochs. After the results, CNN has a slightly greater value than LSTM. But, both are similar. 
 
